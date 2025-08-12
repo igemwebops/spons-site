@@ -1,0 +1,137 @@
+.menu-toggle {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 999;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 30px;
+  height: 3px;
+  margin: 5px;
+  background-color: white;
+}
+
+.radial-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #1a1a1a;
+  width: 300px;
+  height: 100%;
+  padding: 2rem 1rem;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 998;
+  overflow-y: auto;
+}
+
+.radial-menu.open {
+  transform: translateX(0);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.menu-item {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.menu-item > a {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hover-box {
+  position: absolute;
+  top: 100%; /* places it directly below the menu-item */
+  left: 0;
+  background: #2a2a2a;
+  padding: 1rem;
+  border-radius: 10px;
+  display: none;
+  z-index: 1000;
+  min-width: 260px;
+}
+
+.menu-item:hover .hover-box {
+  display: block;
+}
+
+.hover-title {
+  position: relative;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.hover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.hover-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.hover-link:hover {
+  transform: scale(1.05);
+}
+.menu-item:hover .hover-box {
+  display: block;
+}
+
+.hover-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.hover-description {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+.hover-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hover-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+}
+
+.hover-link:hover {
+  color: #4fd1c5;
+}

@@ -1,0 +1,8 @@
+.Photos{
+    margin:80px;
+    column-width: 400px;
+}
+.Photos img{
+    width: 100%;
+    border-radius: 10px;
+}
